@@ -2,13 +2,13 @@ A Python cybersecurity project exploring password security, API integration and 
 A command-line application that checks whether passwords have appeared in known data breaches using the Have I Been Pwned Pwned Passwords API.
 The application uses SHA-1 hashing and the k-Anonymity model to check passwords without transmitting the original password or its complete hash to the API.
 
-📌 Project Overview
+📌 Project Overview - 
 Data breaches expose millions of user credentials, making password security an important part of modern cybersecurity.
 This project explores how publicly available breach data can be used to identify compromised passwords.
 By integrating an external API with Python's hashing capabilities, the application checks passwords against known breached-password records and reports how many times a matching password hash has appeared.
 The project focuses on practical Python development, API communication, data processing and fundamental cybersecurity principles.
 
-✨ Key Features
+✨ Key Features - 
 Password Breach Detection – Checks passwords against known breached-password records.
 SHA-1 Hashing – Converts passwords into hexadecimal hashes before checking.
 Privacy Through k-Anonymity – Sends only the first five characters of a password hash to the API.
@@ -17,7 +17,7 @@ Breach Frequency Reporting – Returns the number of times a matching password h
 Multiple Password Support – Allows multiple passwords to be checked in a single execution.
 Error Handling – Detects unsuccessful API responses and handles unexpected errors.
 
-🛠️ Technologies & Tools
+🛠️ Technologies & Tools - 
 Python 3
 Core application development
 Requests
@@ -52,7 +52,7 @@ The API returns matching hash suffixes. The application compares these against t
 6. Results & Reporting
 If a matching hash is found, the application displays the number of times it appears in known breaches. Otherwise, it reports that no matching record was returned.
 
-🔒 Privacy & Security
+🔒 Privacy & Security - 
 An important aspect of this project is its implementation of the k-Anonymity model.
 Instead of transmitting the complete password hash, the application sends only its first five characters to the API.
 The remaining hash characters are compared locally against the API response.
